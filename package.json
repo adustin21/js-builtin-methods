@@ -1,0 +1,22 @@
+{
+  "name": "js-builtin-methods",
+  "version": "1.0.0",
+  "description": "From-scratch reimplementations of built-in JavaScript methods, for practice. Currently covers Array methods; more categories to follow.",
+  "type": "module",
+  "main": "arrays/src/index.js",
+  "scripts": {
+    "test": "node --test",
+    "lint": "eslint .",
+    "lint:fix": "eslint . --fix",
+    "format": "prettier --write .",
+    "format:check": "prettier --check ."
+  },
+  "license": "MIT",
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "eslint": "^10.8.1",
+    "eslint-config-prettier": "^10.1.8",
+    "globals": "^17.10.0",
+    "prettier": "^3.9.6"
+  }
+}

@@ -1,0 +1,23 @@
+import './map.js';
+import './filter.js';
+import './reduce.js';
+import './forEach.js';
+import './find.js';
+import './some.js';
+import './every.js';
+import './indexOf.js';
+import './slice.js';
+import './concat.js';
+import './join.js';
+import './sort.js';
+import './reverse.js';
+
+import './copyWithin.js';
+import './fill.js';
+import './findIndex.js';
+import './flat.js';
+import './flatMap.js';
+import './includes.js';
+import './entries.js';
+import './keys.js';
+import './values.js';
